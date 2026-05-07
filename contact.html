@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | PetCareHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">PetCare<span>Hub</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <nav class="navbar" id="navbar">
+        <a href="index.html#products">Products</a>
+        <a href="index.html#vet">Vet</a>
+        <a href="index.html#grooming">Grooming</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#adoption">Adoption</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">Dark mode</button>
+        <a href="contact.html" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-wrap">
+      <div class="reveal">
+        <p class="eyebrow">Contact page</p>
+        <h1>Let's care for your pet together.</h1>
+        <p>
+          Need help with appointments, products, grooming, or adoption? Send us
+          your details and our support team will contact you soon.
+        </p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>Vet Appointment</option>
+          <option>Grooming Service</option>
+          <option>Pet Products</option>
+          <option>Adoption Support</option>
+          <option>Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">PetCare<span>Hub</span></a>
+        <p>Your all-in-one platform for pet wellness and care.</p>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <p>Mon-Sat, 9:00 AM - 7:00 PM</p>
+        <p>help@petcarehub.com</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>PetCareHub HQ, Bengaluru</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 PetCareHub. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
